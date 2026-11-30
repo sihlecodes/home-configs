@@ -1,0 +1,6 @@
+[Shortcuts]
+KisToolSelectOutline=N
+KisToolTransform=T;\s
+KritaTransform/KisToolMove=Ctrl+T
+reset_canvas_rotation=Ctrl+Space
+show_color_selector=W

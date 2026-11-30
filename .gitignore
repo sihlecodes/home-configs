@@ -35,3 +35,17 @@ lazy-lock.json
 
 .config/noctalia/plugins
 .config/inkscape/fontcollections/
+
+.config/QtProject/*
+!.config/QtProject/QtCreator.ini
+
+!.config/QtProject/qtcreator/
+.config/QtProject/qtcreator/*
+
+!.config/QtProject/qtcreator/styles/
+!.config/QtProject/qtcreator/snippets/
+!.config/QtProject/qtcreator/externaltools/
+!.config/QtProject/qtcreator/macros/
+!.config/QtProject/qtcreator/templates/
+!.config/QtProject/qtcreator/generic-highlighter/
+

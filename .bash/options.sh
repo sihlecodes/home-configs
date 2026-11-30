@@ -29,8 +29,11 @@ done
 
 shopt -s autocd
 shopt -s direxpand
+shopt -s checkwinsize
+shopt -s expand_aliases
 shopt -s globasciiranges globstar dotglob
 shopt -s interactive_comments
+shopt -s histappend
 shopt -s lithist
 
 export PAGER=less
